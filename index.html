@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101326">
+  <meta name="description" content="Quiz DEV: teste seus conhecimentos sobre os conteúdos do semestre.">
+  <title>Quiz DEV | Revisão do semestre</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow glow-one"></div><div class="page-glow glow-two"></div>
+  <header class="container py-4">
+    <nav class="d-flex justify-content-between align-items-center">
+      <a class="brand text-decoration-none" href="#" aria-label="Quiz Retrô DEV, início"><span class="brand-mark">{"</span> RETRÔ<span class="brand-accent">DEV</span></a>
+      <span class="semester-tag">RETROSPECTIVA • 2º SEMESTRE</span>
+    </nav>
+  </header>
+
+  <main class="container pb-5">
+    <section id="welcome-screen" class="hero-card animate__animated animate__fadeIn">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> DESAFIO DE CONHECIMENTOS</div>
+        <h1>Seu semestre.<br><span>Seu código.</span><br>Seu desafio.</h1>
+        <p class="hero-description">Uma viagem pelos conceitos, ferramentas e aprendizados que marcaram o semestre. Bora testar o que ficou na memória?</p>
+        <form id="start-form" class="start-form">
+          <label for="nickname" class="form-label">Como podemos te chamar?</label>
+          <div class="input-group nickname-group">
+            <input id="nickname" class="form-control" type="text" maxlength="20" placeholder="Digite seu nickname" autocomplete="off" required>
+            <button class="btn btn-neon" type="submit">COMEÇAR <span aria-hidden="true">→</span></button>
+          </div>
+          <small class="privacy-note">Só o nickname. Nenhum dado pessoal é solicitado.</small>
+        </form>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="pixel-window">
+          <div class="window-top"><i></i><i></i><i></i><span>quiz.js</span></div>
+          <div class="code-lines">
+            <p><b>const</b> <em>conhecimento</em> = <strong>"∞"</strong>;</p>
+            <p><b>let</b> <em>desafio</em> = <strong>true</strong>;</p>
+            <p class="indent"><b>if</b> (você.estáPronto) {</p>
+            <p class="indent-two">iniciarQuiz();</p>
+            <p class="indent">}</p>
+            <p class="cursor-line">_</p>
+          </div>
+        </div>
+      
+      </div>
+    </section>
+
+    <section id="quiz-screen" class="quiz-layout d-none">
+      <div class="quiz-topline">
+        <div><span class="eyebrow">MODO DESAFIO</span><h2>Vamos nessa, <span id="player-name"></span>!</h2></div>
+        <div class="score-mini"><span id="question-counter">01</span><small> / 10</small></div>
+      </div>
+      <div class="progress quiz-progress" role="progressbar" aria-label="Progresso do quiz" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+      <div class="question-card animate__animated animate__fadeInUp">
+        <div class="question-meta"><span id="topic-label" class="topic-label">TEMA</span><span id="question-number-label">QUESTÃO 01</span></div>
+        <h3 id="question-text">Carregando pergunta...</h3>
+        <div id="answers" class="answers-grid"></div>
+        <div id="feedback" class="feedback d-none" aria-live="polite"></div>
+        <div class="question-actions">
+          <span class="keyboard-hint">ESCOLHA UMA ALTERNATIVA</span>
+          <button id="next-button" class="btn btn-neon" type="button" disabled>PRÓXIMA <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="result-screen" class="result-card d-none animate__animated animate__zoomIn">
+      <div class="result-icon" aria-hidden="true">✦</div>
+      <div class="eyebrow">DESAFIO CONCLUÍDO</div>
+      <h2 id="result-title">Mandou bem!</h2>
+      <p id="result-message" class="result-message"></p>
+      <div class="result-score"><strong id="final-score">0/10</strong><span id="final-percent">0% de aproveitamento</span></div>
+      <div class="result-stats row g-3">
+        <div class="col-6"><div class="stat-box"><strong id="correct-count">0</strong><span>ACERTOS</span></div></div>
+        <div class="col-6"><div class="stat-box"><strong id="wrong-count">0</strong><span>ERROS</span></div></div>
+      </div>
+      <div id="review-list" class="review-list text-start"></div>
+      <button id="restart-button" class="btn btn-neon mt-4" type="button">JOGAR NOVAMENTE ↻</button>
+    </section>
+
+    <footer class="site-footer">
+  
+    </footer>
+  </main>
+</body>
+</html>

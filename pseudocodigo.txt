@@ -1,0 +1,33 @@
+INÍCIO
+
+    Definir pontuação = 0
+
+    PARA CADA pergunta do quiz FAÇA
+
+        Exibir pergunta e alternativas
+
+        Receber resposta do jogador
+
+        SE resposta escolhida for igual à resposta correta ENTÃO
+
+            Exibir "Resposta correta!"
+            Exibir feedback positivo
+            Adicionar 1 ponto à pontuação
+
+        SENÃO
+
+            Exibir "Resposta incorreta!"
+            Mostrar qual era a resposta correta
+
+        FIM SE
+
+        Avançar para a próxima pergunta
+
+    FIM PARA
+
+    Calcular porcentagem de acertos
+
+    Exibir pontuação final
+    Exibir porcentagem de acertos
+
+FIM

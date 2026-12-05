@@ -1,0 +1,112 @@
+[
+  {
+    "pergunta": "Quais são os quatro pilares do Pensamento Computacional?",
+    "alternativas": [
+      "Hardware, software, internet e banco de dados",
+      "Decomposição, reconhecimento de padrões, abstração e algoritmos",
+      "Entrada, processamento, saída e armazenamento",
+      "Planejamento, programação, teste e publicação"
+    ],
+    "resposta": 1,
+    "tema": "Pensamento Computacional"
+  },
+  {
+    "pergunta": "O que é um algoritmo?",
+    "alternativas": [
+      "Uma linguagem de programação usada apenas em sites",
+      "Um equipamento que executa programas",
+      "Uma sequência finita e ordenada de passos para resolver um problema",
+      "Um desenho que representa exclusivamente telas de um sistema"
+    ],
+    "resposta": 2,
+    "tema": "Algoritmos"
+  },
+  {
+    "pergunta": "Qual é a principal responsabilidade do desenvolvedor ao utilizar IA?",
+    "alternativas": [
+      "Aceitar todas as sugestões da IA sem conferir",
+      "Deixar que a IA tome todas as decisões do projeto",
+      "Evitar testar o que foi produzido pela IA",
+      "Analisar, validar e revisar as sugestões antes de utilizá-las"
+    ],
+    "resposta": 3,
+    "tema": "Inteligência Artificial"
+  },
+  {
+    "pergunta": "Qual é a função do JavaScript no desenvolvimento web?",
+    "alternativas": [
+      "Adicionar interatividade e comportamento às páginas",
+      "Definir sozinho toda a estrutura do conteúdo HTML",
+      "Substituir obrigatoriamente o CSS em qualquer site",
+      "Armazenar fisicamente os arquivos do computador"
+    ],
+    "resposta": 0,
+    "tema": "JavaScript"
+  },
+  {
+    "pergunta": "Qual palavra-chave encerra um caso do switch e evita a execução dos próximos casos?",
+    "alternativas": [
+      "stop",
+      "return",
+      "break",
+      "continue"
+    ],
+    "resposta": 2,
+    "tema": "Switch"
+  },
+  {
+    "pergunta": "Em JavaScript, qual é o índice do primeiro elemento de um array?",
+    "alternativas": [
+      "1",
+      "0",
+      "-1",
+      "Depende da quantidade de elementos"
+    ],
+    "resposta": 1,
+    "tema": "Arrays"
+  },
+  {
+    "pergunta": "Como são organizadas as informações dentro de um objeto JavaScript?",
+    "alternativas": [
+      "Em pares de chave e valor",
+      "Somente em uma sequência de números",
+      "Em linhas e colunas obrigatórias",
+      "Apenas como textos separados por vírgula"
+    ],
+    "resposta": 0,
+    "tema": "Objetos"
+  },
+  {
+    "pergunta": "Segundo a retrospectiva, além do conhecimento técnico, o que ajuda um profissional a crescer?",
+    "alternativas": [
+      "Trabalhar sempre sozinho e evitar conversas",
+      "Priorizar a velocidade, mesmo sem responsabilidade",
+      "Conhecer muitas linguagens, sem precisar colaborar",
+      "Comunicação, pontualidade, responsabilidade e postura profissional"
+    ],
+    "resposta": 3,
+    "tema": "Carreira"
+  },
+  {
+    "pergunta": "No formato JSON, como devem ser escritas as chaves dos objetos?",
+    "alternativas": [
+      "Sem aspas, obrigatoriamente",
+      "Entre aspas duplas",
+      "Entre aspas simples",
+      "Entre parênteses"
+    ],
+    "resposta": 1,
+    "tema": "JSON"
+  },
+  {
+    "pergunta": "Qual atitude ajuda a proteger suas contas e informações pessoais?",
+    "alternativas": [
+      "Reutilizar a mesma senha em todos os serviços",
+      "Abrir links recebidos sem verificar a origem",
+      "Usar senhas fortes, ativar a autenticação em dois fatores e desconfiar de links suspeitos",
+      "Compartilhar códigos de acesso com pessoas conhecidas"
+    ],
+    "resposta": 2,
+    "tema": "Segurança Digital"
+  }
+]
